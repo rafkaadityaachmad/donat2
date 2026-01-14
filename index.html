@@ -3,23 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donat Pelni | Donat Artisanal Premium Jakarta Barat</title>
+    <title>Donat Pelni | Donat Fresh Premium Jakarta Barat</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #FF6B35;
-            --primary-light: #FF8E53;
-            --primary-dark: #E55A2B;
-            --secondary: #2D3047;
-            --accent: #FFD166;
-            --light: #FFFBF5;
-            --light-beige: #F8F4E9;
-            --text: #333333;
-            --success: #06D6A0;
-            --shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
-            --border-radius: 20px;
+            --donut-brown: #8B4513;
+            --donut-cream: #FFE5B4;
+            --donut-chocolate: #7B3F00;
+            --donut-pink: #FFB6C1;
+            --donut-matcha: #98FB98;
+            --donut-oreo: #2C2C2C;
+            --donut-primary: #FF6B35;
+            --donut-secondary: #2D3047;
+            --donut-accent: #FFD166;
+            --donut-light: #FFFBF5;
+            --donut-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
         }
 
         * {
@@ -29,31 +28,33 @@
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--light);
-            color: var(--text);
-            line-height: 1.7;
-            overflow-x: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--donut-light);
+            color: #333333;
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 215, 102, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(139, 69, 19, 0.05) 0%, transparent 20%);
         }
 
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 0 25px;
+            padding: 0 20px;
         }
 
         /* Header dengan tema donat */
         header {
-            background: linear-gradient(135deg, var(--secondary) 0%, #1a1c2f 100%);
+            background: linear-gradient(135deg, var(--donut-secondary) 0%, #1a1c2f 100%);
             color: white;
-            padding: 40px 0 80px;
+            padding: 40px 0 100px;
             position: relative;
             overflow: hidden;
-            border-bottom-left-radius: 40px;
-            border-bottom-right-radius: 40px;
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
         }
 
-        .donut-pattern {
+        .donut-background {
             position: absolute;
             top: 0;
             left: 0;
@@ -61,44 +62,44 @@
             height: 100%;
             opacity: 0.1;
             background-image: 
-                radial-gradient(circle at 20% 30%, var(--accent) 2px, transparent 2px),
-                radial-gradient(circle at 40% 70%, var(--primary) 3px, transparent 3px),
-                radial-gradient(circle at 60% 20%, var(--primary-light) 2px, transparent 2px),
-                radial-gradient(circle at 80% 50%, var(--accent) 3px, transparent 3px),
-                radial-gradient(circle at 30% 80%, var(--primary) 2px, transparent 2px);
-            background-size: 150px 150px;
+                radial-gradient(circle at 10% 20%, var(--donut-accent) 15px, transparent 15px),
+                radial-gradient(circle at 30% 50%, var(--donut-primary) 20px, transparent 20px),
+                radial-gradient(circle at 50% 80%, var(--donut-cream) 12px, transparent 12px),
+                radial-gradient(circle at 70% 30%, var(--donut-pink) 18px, transparent 18px),
+                radial-gradient(circle at 90% 60%, var(--donut-matcha) 15px, transparent 15px);
+            background-size: 200px 200px;
         }
 
         .header-content {
             position: relative;
-            z-index: 2;
+            z-index: 1;
             text-align: center;
         }
 
         .logo {
             display: flex;
-            flex-direction: column;
             align-items: center;
-            gap: 15px;
-            margin-bottom: 20px;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 15px;
         }
 
         .logo-icon {
             position: relative;
-            width: 120px;
-            height: 120px;
-            background: linear-gradient(145deg, var(--primary), var(--primary-light));
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(145deg, var(--donut-brown), var(--donut-chocolate));
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 15px 30px rgba(255, 107, 53, 0.3);
-            animation: float 6s ease-in-out infinite;
+            box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+            animation: donut-rotate 20s linear infinite;
         }
 
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
+        @keyframes donut-rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
         }
 
         .logo-icon::before {
@@ -106,45 +107,33 @@
             position: absolute;
             width: 40px;
             height: 40px;
-            background-color: var(--light-beige);
+            background-color: var(--donut-light);
             border-radius: 50%;
             box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
         }
 
         .logo-icon i {
-            font-size: 3.5rem;
-            color: white;
-            filter: drop-shadow(0 2px 5px rgba(0,0,0,0.2));
+            font-size: 3rem;
+            color: var(--donut-accent);
+            filter: drop-shadow(0 2px 5px rgba(0,0,0,0.3));
+            z-index: 1;
         }
 
         .logo-text h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 3.5rem;
-            font-weight: 700;
-            background: linear-gradient(to right, var(--primary-light), var(--accent));
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--donut-primary), var(--donut-accent));
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
-            margin-bottom: 10px;
             letter-spacing: -0.5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
         }
 
         .logo-text p {
-            font-size: 1.2rem;
+            font-size: 1.3rem;
             opacity: 0.9;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .tagline {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 25px;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 50px;
-            font-size: 1.1rem;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            margin-top: 5px;
         }
 
         /* Cart Icon dengan tema donat */
@@ -152,7 +141,7 @@
             position: fixed;
             top: 30px;
             right: 30px;
-            background: linear-gradient(145deg, var(--primary), var(--primary-light));
+            background: linear-gradient(145deg, var(--donut-primary), #FF8E53);
             color: white;
             width: 70px;
             height: 70px;
@@ -160,15 +149,16 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.6rem;
-            box-shadow: var(--shadow);
+            font-size: 1.8rem;
+            box-shadow: var(--donut-shadow);
             cursor: pointer;
             z-index: 1000;
             transition: var(--transition);
+            border: 3px solid var(--donut-light);
         }
 
         .cart-icon:hover {
-            transform: scale(1.15) rotate(10deg);
+            transform: scale(1.1) rotate(10deg);
             box-shadow: 0 12px 30px rgba(255, 107, 53, 0.4);
         }
 
@@ -176,17 +166,17 @@
             position: absolute;
             top: -5px;
             right: -5px;
-            background: var(--success);
+            background: #06D6A0;
             color: white;
-            width: 28px;
-            height: 28px;
+            width: 30px;
+            height: 30px;
             border-radius: 50%;
-            font-size: 0.9rem;
+            font-size: 1rem;
             font-weight: bold;
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 2px solid white;
+            border: 3px solid var(--donut-light);
         }
 
         /* Sections */
@@ -201,11 +191,25 @@
         }
 
         .section-title h2 {
-            font-family: 'Playfair Display', serif;
             font-size: 2.8rem;
-            color: var(--secondary);
+            color: var(--donut-secondary);
             display: inline-block;
             padding-bottom: 15px;
+            position: relative;
+        }
+
+        .section-title h2::before {
+            content: '🍩';
+            position: absolute;
+            left: -50px;
+            font-size: 2rem;
+        }
+
+        .section-title h2::after {
+            content: '🍩';
+            position: absolute;
+            right: -50px;
+            font-size: 2rem;
         }
 
         .section-title h2::after {
@@ -213,42 +217,36 @@
             position: absolute;
             width: 100px;
             height: 5px;
-            background: linear-gradient(to right, var(--primary), var(--accent));
+            background: linear-gradient(to right, var(--donut-primary), var(--donut-accent));
             bottom: 0;
             left: 50%;
             transform: translateX(-50%);
             border-radius: 5px;
         }
 
-        .section-subtitle {
-            text-align: center;
-            font-size: 1.2rem;
-            color: #666;
-            max-width: 700px;
-            margin: 15px auto 40px;
-        }
-
         /* About */
         .about-content {
             background: white;
-            border-radius: var(--border-radius);
-            padding: 60px;
-            box-shadow: var(--shadow);
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: var(--donut-shadow);
             max-width: 900px;
             margin: 0 auto;
             position: relative;
             overflow: hidden;
+            border: 2px dashed rgba(255, 107, 53, 0.2);
         }
 
         .about-content::before {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -50%;
-            width: 200px;
-            height: 200px;
-            background: radial-gradient(circle, rgba(255, 209, 102, 0.1) 0%, transparent 70%);
+            top: -50px;
+            right: -50px;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, var(--donut-cream) 0%, transparent 70%);
             border-radius: 50%;
+            opacity: 0.3;
         }
 
         .about-content p {
@@ -259,31 +257,25 @@
             z-index: 1;
         }
 
-        .highlight-boxes {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-            margin-top: 40px;
-        }
-
-        .highlight-box {
-            background: var(--light-beige);
+        .highlight {
+            background: linear-gradient(120deg, rgba(255, 107, 53, 0.08) 0%, rgba(255, 209, 102, 0.08) 100%);
             padding: 25px;
             border-radius: 15px;
-            text-align: center;
-            transition: var(--transition);
-            border: 1px solid rgba(255, 107, 53, 0.1);
+            margin-top: 30px;
+            border-left: 5px solid var(--donut-primary);
+            position: relative;
+            z-index: 1;
         }
 
-        .highlight-box:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        .highlight p {
+            text-align: left;
+            margin-bottom: 10px;
         }
 
-        .highlight-box i {
-            font-size: 2.5rem;
-            color: var(--primary);
-            margin-bottom: 15px;
+        .highlight i {
+            color: var(--donut-primary);
+            margin-right: 10px;
+            width: 25px;
         }
 
         /* Menu */
@@ -293,19 +285,20 @@
 
         .menu-category h3 {
             font-size: 2rem;
-            color: var(--secondary);
+            color: var(--donut-secondary);
             margin-bottom: 35px;
             padding-bottom: 15px;
-            border-bottom: 2px dashed rgba(255, 107, 53, 0.3);
+            border-bottom: 3px dotted var(--donut-primary);
             position: relative;
-            font-family: 'Playfair Display', serif;
+            display: inline-block;
         }
 
         .menu-category h3::after {
-            content: '🍩';
+            content: '✦';
             position: absolute;
-            right: 0;
-            font-size: 1.8rem;
+            right: -30px;
+            color: var(--donut-primary);
+            font-size: 1.5rem;
         }
 
         .menu-grid {
@@ -316,12 +309,12 @@
 
         .menu-item {
             background: white;
-            border-radius: var(--border-radius);
+            border-radius: 20px;
             overflow: hidden;
-            box-shadow: var(--shadow);
+            box-shadow: var(--donut-shadow);
             transition: var(--transition);
             position: relative;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.5);
         }
 
         .menu-item:hover {
@@ -329,9 +322,9 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
         }
 
-        .menu-item-img {
-            height: 200px;
-            background: linear-gradient(45deg, var(--light-beige), #f0e6d3);
+        .menu-item-header {
+            height: 180px;
+            background: linear-gradient(45deg, var(--donut-cream), #f8e9d2);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -343,9 +336,14 @@
             width: 120px;
             height: 120px;
             border-radius: 50%;
-            background: linear-gradient(45deg, #8B4513, #D2691E);
             position: relative;
-            box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+            background: conic-gradient(var(--donut-brown) 0% 25%, var(--donut-cream) 25% 75%, var(--donut-brown) 75% 100%);
+            animation: donut-spin 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes donut-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
         }
 
         .donut-visual::before {
@@ -353,7 +351,7 @@
             position: absolute;
             width: 40px;
             height: 40px;
-            background-color: var(--light-beige);
+            background-color: var(--donut-light);
             border-radius: 50%;
             top: 50%;
             left: 50%;
@@ -361,14 +359,16 @@
             box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
         }
 
-        .menu-item:nth-child(2) .donut-visual {
-            background: linear-gradient(45deg, #7B3F00, #C46200);
+        .menu-item[data-category="klasik"] .donut-visual {
+            background: conic-gradient(var(--donut-brown) 0% 25%, var(--donut-cream) 25% 75%, var(--donut-brown) 75% 100%);
         }
-        .menu-item:nth-child(3) .donut-visual {
-            background: linear-gradient(45deg, #FFE5B4, #FFC98A);
+        
+        .menu-item[data-category="favorit"] .donut-visual {
+            background: conic-gradient(var(--donut-chocolate) 0% 25%, var(--donut-pink) 25% 50%, var(--donut-matcha) 50% 75%, var(--donut-chocolate) 75% 100%);
         }
-        .menu-item:nth-child(4) .donut-visual {
-            background: linear-gradient(45deg, #FFB6C1, #FF8BA0);
+        
+        .menu-item[data-category="premium"] .donut-visual {
+            background: conic-gradient(var(--donut-oreo) 0% 20%, #FFB347 20% 40%, #FFCCD5 40% 60%, #A7E9AF 60% 80%, var(--donut-oreo) 80% 100%);
         }
 
         .menu-item-content {
@@ -378,40 +378,27 @@
         .menu-item-name {
             font-size: 1.5rem;
             font-weight: 700;
-            color: var(--secondary);
+            color: var(--donut-secondary);
             margin-bottom: 10px;
-            font-family: 'Playfair Display', serif;
-        }
-
-        .menu-item-desc {
-            color: #666;
-            font-size: 0.95rem;
-            margin-bottom: 20px;
-            min-height: 40px;
-        }
-
-        .menu-item-price-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 20px;
         }
 
         .menu-item-price {
             font-size: 1.8rem;
             font-weight: 800;
-            color: var(--primary);
+            color: var(--donut-primary);
+            margin: 15px 0;
             cursor: pointer;
             transition: var(--transition);
+            display: inline-block;
             padding: 10px 20px;
             border-radius: 50px;
-            background: rgba(255, 107, 53, 0.08);
+            background: rgba(255, 107, 53, 0.1);
             position: relative;
             overflow: hidden;
         }
 
         .menu-item-price:hover {
-            background: var(--primary);
+            background: var(--donut-primary);
             color: white;
             transform: scale(1.05);
             box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
@@ -421,36 +408,27 @@
             transform: scale(0.95);
         }
 
-        .menu-item-price::after {
-            content: '💖';
-            position: absolute;
-            top: -20px;
-            right: 10px;
-            opacity: 0;
-            transition: var(--transition);
-        }
-
-        .menu-item-price:hover::after {
-            top: 5px;
-            opacity: 1;
-        }
-
         .add-to-cart {
-            background: linear-gradient(to right, var(--primary), var(--primary-light));
+            display: block;
+            width: 100%;
+            background: linear-gradient(to right, var(--donut-primary), #FF8E53);
             color: white;
             border: none;
-            padding: 12px 25px;
-            border-radius: 50px;
-            font-size: 1rem;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 1.1rem;
             font-weight: 600;
             cursor: pointer;
             transition: var(--transition);
+            margin-top: 10px;
             display: flex;
             align-items: center;
-            gap: 8px;
+            justify-content: center;
+            gap: 10px;
         }
 
         .add-to-cart:hover {
+            background: linear-gradient(to right, #E55A2B, #FF7B42);
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(255, 107, 53, 0.4);
         }
@@ -459,11 +437,11 @@
             position: absolute;
             top: 20px;
             right: 20px;
-            background: linear-gradient(45deg, var(--success), #05C48F);
+            background: linear-gradient(45deg, #06D6A0, #05C48F);
             color: white;
             padding: 8px 18px;
             border-radius: 50px;
-            font-size: 0.8rem;
+            font-size: 0.9rem;
             font-weight: 600;
             box-shadow: 0 5px 15px rgba(6, 214, 160, 0.3);
             z-index: 1;
@@ -482,6 +460,7 @@
             transition: right 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             display: flex;
             flex-direction: column;
+            border-left: 5px solid var(--donut-primary);
         }
 
         .cart-sidebar.active {
@@ -490,7 +469,7 @@
 
         .cart-header {
             padding: 30px;
-            background: linear-gradient(135deg, var(--secondary), #3a3e5f);
+            background: linear-gradient(135deg, var(--donut-secondary), #3a3e5f);
             color: white;
             display: flex;
             justify-content: space-between;
@@ -499,7 +478,9 @@
 
         .cart-header h3 {
             font-size: 1.8rem;
-            font-family: 'Playfair Display', serif;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
         .close-cart {
@@ -523,7 +504,7 @@
             flex: 1;
             padding: 25px;
             overflow-y: auto;
-            background: var(--light-beige);
+            background: #f9f5f0;
         }
 
         .cart-item {
@@ -536,6 +517,7 @@
             margin-bottom: 15px;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
             transition: var(--transition);
+            border-left: 4px solid var(--donut-primary);
         }
 
         .cart-item:hover {
@@ -545,11 +527,11 @@
         .cart-item-info h4 {
             font-size: 1.2rem;
             margin-bottom: 8px;
-            color: var(--secondary);
+            color: var(--donut-secondary);
         }
 
         .cart-item-price {
-            color: var(--primary);
+            color: var(--donut-primary);
             font-weight: 700;
             font-size: 1.1rem;
         }
@@ -568,7 +550,7 @@
         }
 
         .cart-item-decrease, .cart-item-increase {
-            background: var(--light-beige);
+            background: #f9f5f0;
             border: none;
             width: 35px;
             height: 35px;
@@ -583,7 +565,7 @@
         }
 
         .cart-item-decrease:hover, .cart-item-increase:hover {
-            background: var(--primary);
+            background: var(--donut-primary);
             color: white;
         }
 
@@ -599,7 +581,7 @@
             font-size: 1.8rem;
             font-weight: 700;
             margin-bottom: 25px;
-            color: var(--secondary);
+            color: var(--donut-secondary);
         }
 
         .cart-actions {
@@ -623,13 +605,13 @@
         }
 
         .checkout-btn {
-            background: linear-gradient(to right, var(--success), #05C48F);
+            background: linear-gradient(to right, #25D366, #128C7E);
             color: white;
         }
 
         .checkout-btn:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(6, 214, 160, 0.4);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
         }
 
         .clear-cart-btn {
@@ -644,18 +626,19 @@
 
         /* CTA */
         .cta {
-            background: linear-gradient(135deg, rgba(45, 48, 71, 0.95), rgba(58, 62, 95, 0.95)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background: linear-gradient(rgba(45, 48, 71, 0.95), rgba(58, 62, 95, 0.95)), url('https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
             background-size: cover;
             background-position: center;
             color: white;
             text-align: center;
-            border-radius: var(--border-radius);
+            border-radius: 30px;
             padding: 80px 50px;
             margin: 60px auto;
             max-width: 1100px;
-            box-shadow: var(--shadow);
+            box-shadow: var(--donut-shadow);
             position: relative;
             overflow: hidden;
+            border: 3px solid rgba(255, 209, 102, 0.3);
         }
 
         .cta::before {
@@ -670,7 +653,6 @@
         }
 
         .cta h2 {
-            font-family: 'Playfair Display', serif;
             font-size: 3rem;
             margin-bottom: 20px;
             position: relative;
@@ -742,31 +724,35 @@
 
         /* Footer */
         footer {
-            background: var(--secondary);
+            background: var(--donut-secondary);
             color: white;
             padding: 60px 0 30px;
             text-align: center;
-            border-top-left-radius: 40px;
-            border-top-right-radius: 40px;
+            border-top-left-radius: 60px;
+            border-top-right-radius: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            background-image: 
+                radial-gradient(circle at 20% 30%, var(--donut-accent) 10px, transparent 10px),
+                radial-gradient(circle at 80% 70%, var(--donut-primary) 15px, transparent 15px);
+            background-size: 150px 150px;
         }
 
         .footer-content {
             max-width: 800px;
             margin: 0 auto;
-        }
-
-        .footer-logo {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 30px;
-        }
-
-        .footer-logo .logo-icon {
-            width: 80px;
-            height: 80px;
-            animation: none;
+            position: relative;
+            z-index: 1;
         }
 
         .footer-links {
@@ -792,12 +778,12 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: var(--primary);
+            background: var(--donut-primary);
             transition: var(--transition);
         }
 
         .footer-links a:hover {
-            color: var(--accent);
+            color: var(--donut-accent);
         }
 
         .footer-links a:hover::after {
@@ -840,6 +826,11 @@
             
             .section-title h2 {
                 font-size: 2.2rem;
+            }
+            
+            .section-title h2::before,
+            .section-title h2::after {
+                display: none;
             }
             
             .about-content {
@@ -890,34 +881,6 @@
                 font-size: 2rem;
             }
         }
-
-        /* Animations */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .animate-fade-in-up {
-            animation: fadeInUp 0.8s ease forwards;
-        }
-
-        .animate-delay-1 {
-            animation-delay: 0.2s;
-        }
-
-        .animate-delay-2 {
-            animation-delay: 0.4s;
-        }
-
-        .animate-delay-3 {
-            animation-delay: 0.6s;
-        }
     </style>
 </head>
 <body>
@@ -929,7 +892,7 @@
 
     <!-- Header -->
     <header>
-        <div class="donut-pattern"></div>
+        <div class="donut-background"></div>
         <div class="container">
             <div class="header-content">
                 <div class="logo">
@@ -938,10 +901,9 @@
                     </div>
                     <div class="logo-text">
                         <h1>Donat Pelni</h1>
-                        <p>Donat Artisanal Premium • Dibuat dengan Cinta • Jakarta Barat</p>
+                        <p>Donat Fresh Premium • Harga Terjangkau • Jakarta Barat</p>
                     </div>
                 </div>
-                <div class="tagline">Setiap Gigitan adalah Kebahagiaan</div>
             </div>
         </div>
     </header>
@@ -975,30 +937,15 @@
     <!-- About Section -->
     <section id="about">
         <div class="container">
-            <div class="section-title animate-fade-in-up">
+            <div class="section-title">
                 <h2>Tentang Donat Pelni</h2>
             </div>
-            <div class="section-subtitle animate-fade-in-up animate-delay-1">Kami menghadirkan kelezatan dalam setiap donat dengan resep rahasia yang telah turun-temurun</div>
-            
-            <div class="about-content animate-fade-in-up animate-delay-2">
-                <p>Donat Pelni adalah UMKM donat artisanal yang menyajikan donat fresh setiap hari dengan bahan-bahan premium pilihan. Kami percaya bahwa donat yang baik dimulai dari bahan terbaik dan dibuat dengan penuh cinta.</p>
-                
-                <div class="highlight-boxes">
-                    <div class="highlight-box">
-                        <i class="fas fa-heart"></i>
-                        <h4>Dibuat dengan Cinta</h4>
-                        <p>Setiap donat dibuat dengan perhatian penuh dan resep rahasia keluarga</p>
-                    </div>
-                    <div class="highlight-box">
-                        <i class="fas fa-leaf"></i>
-                        <h4>Bahan Premium</h4>
-                        <p>Menggunakan bahan-bahan terpilih tanpa pengawet dan pewarna buatan</p>
-                    </div>
-                    <div class="highlight-box">
-                        <i class="fas fa-clock"></i>
-                        <h4>Fresh Daily</h4>
-                        <p>Donat dibuat setiap hari untuk memastikan kesegaran maksimal</p>
-                    </div>
+            <div class="about-content">
+                <p>Donat Pelni adalah UMKM donat rumahan yang menyajikan donat fresh setiap hari dengan kualitas premium dan harga terjangkau. Kami berkomitmen untuk memberikan pengalaman terbaik dalam setiap gigitan donat kami.</p>
+                <div class="highlight">
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Lokasi Strategis:</strong> Dekat RS Pelni – Jakarta Barat</p>
+                    <p><i class="fas fa-clock"></i> <strong>Waktu Operasional:</strong> Setiap Hari, 08.00 - 20.00 WIB</p>
+                    <p><i class="fas fa-utensils"></i> <strong>Sajian:</strong> Cocok untuk camilan keluarga, teman kerja, maupun oleh-oleh</p>
                 </div>
             </div>
         </div>
@@ -1007,13 +954,12 @@
     <!-- Menu Section -->
     <section id="menu">
         <div class="container">
-            <div class="section-title animate-fade-in-up">
+            <div class="section-title">
                 <h2>Menu Donat Kami</h2>
             </div>
-            <div class="section-subtitle animate-fade-in-up animate-delay-1">Pilih dari berbagai varian donat lezat kami yang dibuat khusus untuk Anda</div>
             
             <!-- Klasik -->
-            <div class="menu-category animate-fade-in-up animate-delay-1">
+            <div class="menu-category">
                 <h3>Donat Klasik</h3>
                 <div class="menu-grid" id="klasikGrid">
                     <!-- Items will be populated by JavaScript -->
@@ -1021,7 +967,7 @@
             </div>
             
             <!-- Favorit -->
-            <div class="menu-category animate-fade-in-up animate-delay-2">
+            <div class="menu-category">
                 <h3>Donat Favorit</h3>
                 <div class="menu-grid" id="favoritGrid">
                     <!-- Items will be populated by JavaScript -->
@@ -1029,7 +975,7 @@
             </div>
             
             <!-- Premium -->
-            <div class="menu-category animate-fade-in-up animate-delay-3">
+            <div class="menu-category">
                 <h3>Donat Premium</h3>
                 <div class="menu-grid" id="premiumGrid">
                     <!-- Items will be populated by JavaScript -->
@@ -1041,36 +987,27 @@
     <!-- CTA Section -->
     <section id="cta">
         <div class="container">
-            <div class="cta animate-fade-in-up">
-                <h2>Pesan Donat Premium Sekarang</h2>
-                <p>Donat Pelni siap memenuhi kebutuhan camilan premium Anda dengan donat artisanal yang dibuat fresh setiap hari. Pesan sekarang dan nikmati kelezatan yang tak terlupakan.</p>
+            <div class="cta">
+                <h2>Pesan Donat Fresh Sekarang</h2>
+                <p>Donat Pelni siap memenuhi kebutuhan camilan Anda dengan donat fresh yang dibuat setiap hari. Pesan sekarang dan nikmati kelezatan donat premium dengan harga terjangkau.</p>
                 
                 <div class="contact-info">
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Lokasi</h4>
-                            <p>Dekat RS Pelni, Jakarta Barat</p>
-                        </div>
+                        <span>Dekat RS Pelni, Jakarta Barat</span>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-phone-alt"></i>
-                        <div>
-                            <h4>Telepon</h4>
-                            <p>0878-1453-0831</p>
-                        </div>
+                        <span>0878-1453-0831</span>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-instagram"></i>
-                        <div>
-                            <h4>Instagram</h4>
-                            <p>@DonatPelni.id</p>
-                        </div>
+                        <span>@DonatPelni.id</span>
                     </div>
                 </div>
                 
                 <a href="https://wa.me/6287814530831" class="btn-whatsapp" target="_blank">
-                    <i class="fab fa-whatsapp"></i> Pesan via WhatsApp Sekarang
+                    <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
                 </a>
             </div>
         </div>
@@ -1080,41 +1017,46 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo">
-                    <div class="logo-icon">
-                        <i class="fas fa-donut"></i>
-                    </div>
-                    <div class="logo-text">
-                        <h1>Donat Pelni</h1>
-                    </div>
-                </div>
-                
                 <div class="footer-links">
                     <a href="#about">Tentang Kami</a>
                     <a href="#menu">Menu</a>
-                    <a href="#cta">Kontak</a>
                     <a href="https://wa.me/6287814530831" target="_blank">Pesan</a>
                     <a href="https://instagram.com/DonatPelni.id" target="_blank">Instagram</a>
                 </div>
                 
                 <div class="copyright">
-                    © 2026 Donat Pelni | Donat Artisanal Premium Jakarta Barat. All rights reserved.
+                    © 2026 Donat Pelni | Donat Fresh Premium Jakarta Barat. All rights reserved.
                 </div>
             </div>
         </div>
     </footer>
 
     <script>
-        // Menu Data dengan deskripsi
+        // Menu Data
         const menuData = {
             klasik: [
-                { 
-                    id: 1, 
-                    name: "Donat Gula Halus", 
-                    price: 5000,
-                    desc: "Donat lembut dengan taburan gula halus yang melimpah"
-                },
-                { 
-                    id: 2, 
-                    name: "Cokelat Glaze", 
-                    price: 500
+                { id: 1, name: "Donat Gula Halus", price: 5000 },
+                { id: 2, name: "Cokelat Glaze", price: 5000 },
+                { id: 3, name: "Vanilla Glaze", price: 5000 },
+                { id: 4, name: "Strawberry Glaze", price: 5000 }
+            ],
+            favorit: [
+                { id: 5, name: "Cokelat Meses", price: 6000 },
+                { id: 6, name: "Keju Parut", price: 6000 },
+                { id: 7, name: "Matcha Glaze", price: 6000 },
+                { id: 8, name: "Cokelat Kacang", price: 6000 }
+            ],
+            premium: [
+                { id: 9, name: "Cokelat Lumer", price: 7000, badge: "Terlaris" },
+                { id: 10, name: "Oreo Crunch", price: 7000 },
+                { id: 11, name: "Choco Cheese", price: 7000, badge: "Baru" },
+                { id: 12, name: "Strawberry Cream", price: 7000 }
+            ]
+        };
+
+        // Cart State
+        let cart = JSON.parse(localStorage.getItem('donatPelniCart')) || [];
+        
+        // DOM Elements
+        const cartToggle = document.getElementById('cartToggle');
+        const cartSidebar = document.getElementById
